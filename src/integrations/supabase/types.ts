@@ -21,6 +21,7 @@ export type Database = {
           product_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -52,6 +53,7 @@ export type Database = {
           quantity: number
           unit_price_cents: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           order_id: string
@@ -99,6 +101,7 @@ export type Database = {
           total_cents: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_address?: string | null
@@ -143,6 +146,7 @@ export type Database = {
           price_cents: number
           stock: number
         }
+        ComputedFields: never
         Insert: {
           badge?: string | null
           category?: string | null
@@ -182,6 +186,7 @@ export type Database = {
           full_name: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -206,6 +211,7 @@ export type Database = {
           min_order_cents: number | null
           percent: number
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -232,6 +238,7 @@ export type Database = {
           updated_at: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           key: string
           updated_at?: string
@@ -251,6 +258,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
