@@ -1,2 +1,4 @@
 # Architecture rules
 - Shopping presentation uses the existing cart store, product queries and checkout promotion validation; reference mockups must not introduce fake product variants or promotional codes because purchasable data remains authoritative.
+- Configure Vite directly with standard TanStack Start, React, Tailwind, tsconfig paths and build-only Nitro plugins; preserve the custom server entry and public-only env defines to keep deployment portable without exposing secrets.
+- Keep hosted builds on fully bundled Cloudflare output in dist/server and dist/client, and default external builds to Vercel with NITRO_PRESET override; the two hosting runtimes require different deployment artifacts.
